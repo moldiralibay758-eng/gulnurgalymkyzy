@@ -32,7 +32,7 @@ div[data-testid="stMetric"] {
 """, unsafe_allow_html=True)
 
 # Заголовок
-st.title("💰 SMART BUDGET")
+st.title("💰 moldirdin magazin")
 st.markdown(
     "<h3 style='text-align:center;'>Жеке қаржыны басқару жүйесі</h3>",
     unsafe_allow_html=True
