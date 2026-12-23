@@ -176,6 +176,7 @@ if st.button("🌍 САЯХАТТЫ ЕСЕПТЕУ", use_container_width=True):
             f"{daily:,.0f} ₸"
         )
 
+
         c3.metric(
             "👥 Бір адамға",
             f"{person:,.0f} ₸"
